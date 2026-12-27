@@ -1,7 +1,7 @@
 /* CODEMMO.VN — Facebook-style community feed */
 (function () {
   const C = window.CM, S = window.CMSite;
-  document.getElementById('navSlot').innerHTML = S.nav('/cong-dong');
+  document.getElementById('navSlot').innerHTML = S.nav(location.pathname === '/community' ? '/community' : '/cong-dong');
   let user = null, type = '', posts = [];
 
   const postHtml = (p) => {
