@@ -1,0 +1,21 @@
+/* CODEMMO.VN — shared polish: 3D icons, avatars, skeletons, entrance motion */
+.cm-avatar{border-radius:50%;object-fit:cover;flex-shrink:0;border:2px solid rgba(253,132,56,.35)}
+.cm-avatar-fallback{display:inline-grid;place-items:center;background:linear-gradient(145deg,#fd8438,#c8561b);color:#fff;font-weight:800;border-radius:50%;flex-shrink:0}
+.verified-badge{display:inline-flex;align-items:center;vertical-align:middle}
+.cm-icon-3d{display:inline-grid;place-items:center;border-radius:12px;background:var(--i3d);color:#fff;font-weight:800;
+  box-shadow:inset 0 2px 3px rgba(255,255,255,.45),inset 0 -3px 6px rgba(0,0,0,.25),0 8px 16px rgba(0,0,0,.18);
+  position:relative;transform:perspective(300px) rotateX(6deg);transition:transform .25s,box-shadow .25s;flex-shrink:0}
+.cm-icon-3d:after{content:'';position:absolute;inset:2px 2px 45% 2px;border-radius:10px 10px 50% 50%;background:linear-gradient(180deg,rgba(255,255,255,.34),transparent);pointer-events:none}
+.cm-icon-3d:hover{transform:perspective(300px) rotateX(0) translateY(-3px) scale(1.06);box-shadow:inset 0 2px 3px rgba(255,255,255,.5),inset 0 -3px 6px rgba(0,0,0,.25),0 14px 24px rgba(0,0,0,.22)}
+.skel,.skeleton{background:linear-gradient(90deg,#eef0f3 25%,#e2e6ec 50%,#eef0f3 75%);background-size:200% 100%;animation:cmShimmer 1.3s infinite;border-radius:8px}
+@keyframes cmShimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+[data-aos]{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
+[data-aos].aos-animate{opacity:1;transform:none}
+.cm-navbar{background:linear-gradient(120deg,#161b22,#202731)!important;border-bottom:2px solid #fd8438!important}
+.cm-navbar .nav-link,.cm-navbar .navbar-brand{color:#e6edf3!important}
+.cm-navbar .nav-link:hover,.cm-navbar .nav-link.active{color:#fd8438!important}
+.cm-gradient-text{background:linear-gradient(120deg,#fd8438,#ffc27a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cm-card{border:1px solid rgba(127,140,160,.16);border-radius:14px;transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s}
+.cm-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.cm-btn-orange{background:linear-gradient(135deg,#fd8438,#e5631e);border:0;color:#fff;font-weight:600;box-shadow:0 6px 16px rgba(253,132,56,.28)}
+.cm-btn-orange:hover{color:#fff;filter:brightness(1.08);transform:translateY(-1px)}
