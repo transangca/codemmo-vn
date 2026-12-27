@@ -3,13 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DICHVU.INFO - CUNG CẤP DỊCH VỤ LƯU TRỮ, TÊN MIỀN, MÃ NGUỒN, THIẾT KẾ WEBSITE TRỌN GÓI BẢO MẬT</title>
-  <meta name="description" content="Dịch vụ thiết kế website theo yêu cầu, mua bán mã nguồn, dịch vụ uy tín, hỗ trợ nhiệt tình. Đội ngũ chăm sóc khách hàng 24/24">
-  <meta name="keywords" content="dichvu, dichvu.info , dịch vụ tạo web, bán code, mua code uy tín, dichvu.info, ytb dichvu, tạo website, hướng dẫn làm website, bán clone, api thanh toán, api dichvu, api.dichvu.info, it, làm web, tạo shop game miễn phí, hosting, tao shop free fire, tao shop roblox, thiet ke web mien phi, mien phi">
-  <!--favicon-->
-  <link rel="icon" href="https://dichvu.info/storage/header/logo-icon.png" type="image/png">
-  <link rel="image" href="https://dichvu.info/storage/header/image.png" type="image/png">
+  <title>CODEMMO.VN - CUNG CẤP MÃ NGUỒN, THIẾT KẾ WEBSITE MMO TRỌN GÓI</title>
+  <meta name="description" content="CODEMMO.VN - Chuyên cung cấp mã nguồn game, shop tài khoản, nạp thẻ, thiết kế website MMO theo yêu cầu. Uy tín - Bảo mật - Hỗ trợ 24/7.">
+  <meta name="keywords" content="codemmo, codemmo.vn, mã nguồn mmo, bán code website, thiết kế website mmo, code shop game, code nạp thẻ, hosting, api thanh toán">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link href="buiducthanh.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-  <script>window.V79_API = 'api.php';</script>
+  <script>window.APP_API = 'api.php';</script>
 </head>

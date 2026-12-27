@@ -3368,3 +3368,25 @@
 .dv-close{position:absolute;top:10px;right:12px;background:none;border:0;font-size:18px;color:#67676a;cursor:pointer}
 .dv-err{color:#e74c3c;font-size:12px;min-height:16px;margin-top:8px}
 .dv-toast{position:fixed;top:14px;right:14px;z-index:1100;background:#24272b;color:#fff;padding:10px 15px;border-radius:6px;font-size:12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+
+/* ==========================================================
+   CODEMMO.VN — chuyển động nhẹ + nền Admin (giữ nguyên CSS gốc phía trên)
+   ========================================================== */
+#hero-wrapper .fill.effect-sparkle{animation:cmSparkle 9s ease-in-out infinite alternate}
+@keyframes cmSparkle{from{opacity:.72;transform:scale(1)}to{opacity:1;transform:scale(1.05)}}
+.hero-content{animation:cmFadeUp .7s cubic-bezier(.2,.8,.2,1) both}
+.hero-search{animation:cmFadeUp .7s .12s cubic-bezier(.2,.8,.2,1) both}
+.hero-tags{animation:cmFadeUp .7s .22s cubic-bezier(.2,.8,.2,1) both}
+@keyframes cmFadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.index-card{transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease}
+.index-card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.18)!important}
+.card-image .featured-image{transition:transform .45s ease}
+.card-image:hover .featured-image{transform:scale(1.04)}
+.button3x,.popular-tag,.menu-top .btn{transition:transform .18s ease,filter .18s ease}
+.button3x:hover,.popular-tag:hover,.menu-top .btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.codemmo-admin-fab{position:fixed;right:20px;bottom:20px;z-index:1040;width:50px;height:50px;border-radius:50%;border:2px solid #fd8438;background:#24272b;color:#fff;font-size:19px;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.35);transition:transform .2s,background .2s}
+.codemmo-admin-fab:hover{transform:translateY(-3px) scale(1.06);background:#2b2e32}
+.cm-modal-backdrop{position:fixed;inset:0;z-index:1050;background:rgba(16,20,26,.68);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:16px;animation:cmFade .18s ease}
+@keyframes cmFade{from{opacity:0}to{opacity:1}}
+.cm-modal-panel{animation:cmPop .24s cubic-bezier(.2,.9,.3,1.15)}
+@keyframes cmPop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}

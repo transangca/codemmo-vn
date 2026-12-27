@@ -1,11 +1,11 @@
 {
-  "name": "v79-cmsnt-theme",
+  "name": "codemmo-vn",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
+  "description": "CODEMMO.VN - MMO web design & source code marketplace | Cloudflare Workers + Bootstrap 5.3 Admin with 2FA",
   "scripts": {
-    "deploy": "wrangler deploy"
-  },
-  "devDependencies": {
-    "wrangler": "^4.0.0"
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
   }
 }

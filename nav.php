@@ -3,13 +3,12 @@
         <div class='promo-bar show'>
             <marquee><em>HOT</em> GIỚI THIỆU KHÁCH HÀNG MUA CODE NHẬN NGAY 16% - 20% GIÁ TRỊ CỦA CODE ĐÓ!</marquee>
         </div>
-        <!--<div class='promo-bar show'><em>HOT</em> <a href='/2021/02/khuyen-mai-template-mung-xuan-2021.html'>Khuyến mãi mua 1 tặng 1, giảm giá lên đến 50%</a></div>-->
         <header id='header-wrapper'>
             <div class='row'>
                 <div class='container'>
                     <div class='site-logo'>
-                        <a class='logo-link' href='/' title='DICHVU.INFO | THIẾT KẾ WEBSITE MMO'>
-                        <img src='https://i.imgur.com/DyQoilV.png' />
+                        <a class='logo-link' href='/' title='CODEMMO.VN | THIẾT KẾ WEBSITE MMO'>
+                        <img src='assets/logo.svg' alt='CODEMMO.VN' />
                         </a>
                     </div>
                     <div class='menu-top'>
@@ -28,9 +27,9 @@
                         <ul class='menu' id='menu' role='menubar'>
                             <a class='active' href='/' itemprop='url' role='menuitem'>
                                 <span itemprop='name'><i class='fas fa-home'></i> TRANG CHỦ</span></a>
-                            <a href='/' itemprop='url' role='menuitem'> <span itemprop='name'> Mã Nguồn</span></a>
-                            <a href='/' itemprop='url' role='menuitem'> <span itemprop='name'> Tạo Websie</span></a>
-                            <a href='/' itemprop='url' role='menuitem'> <span itemprop='name'> Mua Hosting</span></a>
+                            <a href='/#content-wrapper' itemprop='url' role='menuitem'> <span itemprop='name'> Mã Nguồn</span></a>
+                            <a href='/#services' itemprop='url' role='menuitem'> <span itemprop='name'> Tạo Website</span></a>
+                            <a href='/#Blog1' itemprop='url' role='menuitem'> <span itemprop='name'> Code Mới</span></a>
                         </ul>
                     </nav>
                     <div class='search'>
@@ -42,4 +41,3 @@
                 </div>
             </div>
         </div>
-        
