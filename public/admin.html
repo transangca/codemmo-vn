@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CODEMMO.VN · Admin Control Center</title>
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/@tabler/core@1.4.0/dist/css/tabler.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.28.1/dist/tabler-icons.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" rel="stylesheet">
+  <link href="/assets/shared.css" rel="stylesheet">
+  <style>
+    :root{--cm-orange:#fd8438;--cm-dark:#161b22}
+    .navbar-brand-autodark img{height:30px}
+    .admin-login{background:linear-gradient(135deg,#0e1420,#1c2637 55%,#3a2b23);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+    .admin-login .card{width:min(430px,100%);border:0;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+    .skel{background:linear-gradient(90deg,#eef0f3 25%,#e2e6ec 50%,#eef0f3 75%);background-size:200% 100%;animation:shimmer 1.3s infinite;border-radius:8px}
+    @keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+    .stat-card{border:1px solid var(--tblr-border-color);border-radius:12px;transition:transform .22s,box-shadow .22s}
+    .stat-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+    .stat-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:rgba(253,132,56,.12);color:var(--cm-orange)}
+    .nav-link.active{background:rgba(253,132,56,.12)!important;color:var(--cm-orange)!important;font-weight:600}
+    .table td,.table th{vertical-align:middle}
+    .page-section{display:none} .page-section.active{display:block;animation:fadeIn .3s ease}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .verified-badge{display:inline-flex;align-items:center;gap:4px;color:#1d9bf0;font-weight:600}
+  </style>
+</head>
+<body>
+<div id="app"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tabler/core@1.4.0/dist/js/tabler.min.js"></script>
+<script src="/assets/shared.js"></script>
+<script src="/assets/admin-app.js"></script>
+</body>
+</html>
