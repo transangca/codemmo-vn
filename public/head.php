@@ -1,1 +1,11 @@
-PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9InZpIj4KPGhlYWQ+CiAgPG1ldGEgY2hhcnNldD0idXRmLTgiPgogIDxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSI+CiAgPHRpdGxlPlY3OSB8IFRydW5nIHTDom0gxJHhuqFpIGzDvSBnYW1lPC90aXRsZT4KICA8bWV0YSBuYW1lPSJkZXNjcmlwdGlvbiIgY29udGVudD0iVjc5IC0gQ+G7lW5nIGdhbWUgxJHhu5VpIHRoxrDhu59uZywgdGjhursgY8OgbyAxVjIsIG7huqFwIHLDunQgdOG7sSDEkeG7mW5nIDI0LzcgdsOgIHRydW5nIHTDom0gxJHhuqFpIGzDvS4iPgogIDxsaW5rIHJlbD0iaWNvbiIgaHJlZj0iYXNzZXRzL3Y3OS1pY29uLnN2ZyIgdHlwZT0iaW1hZ2Uvc3ZnK3htbCI+CiAgPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSJodHRwczovL2NkbmpzLmNsb3VkZmxhcmUuY29tL2FqYXgvbGlicy9mb250LWF3ZXNvbWUvNS4xNS40L2Nzcy9hbGwubWluLmNzcyI+CiAgPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSJidWlkdWN0aGFuaC5jc3MiPgo8L2hlYWQ+Cg==
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V79 | Trung tâm đại lý game</title>
+  <meta name="description" content="V79 - Cổng game đổi thưởng, thẻ cào 1V2, nạp rút tự động 24/7 và trung tâm đại lý.">
+  <link rel="icon" href="assets/v79-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="buiducthanh.css">
+</head>

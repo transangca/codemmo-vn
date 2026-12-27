@@ -1,1 +1,88 @@
-PD9waHAKLyoqCiAqIFY3OSBBZG1pbiBBdXRoICsgQ29uZmlnIEFQSSAoUEhQKQogKiDEkMSDbmcgbmjhuq1wIHF14bqjbiB0cuG7iyBi4bqxbmcgc2Vzc2lvbiArIHBhc3N3b3JkX2hhc2gsIGzGsHUgY+G6pXUgaMOsbmggdsOgbyBhZG1pbl9kYXRhLmpzb24KICogTeG6t2MgxJHhu4tuaDogYWRtaW4gLyBWNzlAYWRtaW4yMDI2CiAqLwpzZXNzaW9uX3N0YXJ0KCk7CmhlYWRlcignQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04Jyk7Cgpjb25zdCBEQVRBX0ZJTEUgPSBfX0RJUl9fIC4gJy9hZG1pbl9kYXRhLmpzb24nOwpjb25zdCBERUZBVUxUX1VTRVIgPSAnYWRtaW4nOwoKZnVuY3Rpb24gbG9hZF9kYXRhKCkgewogICAgJGRlZmF1bHRzID0gWwogICAgICAgICdwYXNzd29yZEhhc2gnID0+IHBhc3N3b3JkX2hhc2goJ1Y3OUBhZG1pbjIwMjYnLCBQQVNTV09SRF9ERUZBVUxUKSwKICAgICAgICAnc2V0dGluZ3MnID0+IFsKICAgICAgICAgICAgJ3NpdGVOYW1lJyA9PiAnVjc5JywKICAgICAgICAgICAgJ2hvdGxpbmUnID0+ICcwNy0xNy0yNycsCiAgICAgICAgICAgICdiYW5uZXJUZXh0JyA9PiAnVOG6pFQgQ+G6oiAxLjEuMS4xIFRI4bq6IEPDgE8gMVYyIMSQ4buAIENIxq/GoE5HIEzhu7BDIEzhu5pOIEdJ4bqiTSBHScOBJywKICAgICAgICAgICAgJ2phY2twb3QnID0+ICcyIDMgNSAwIDQgNSA3IDInLAogICAgICAgIF0sCiAgICBdOwogICAgaWYgKCFmaWxlX2V4aXN0cyhEQVRBX0ZJTEUpKSByZXR1cm4gJGRlZmF1bHRzOwogICAgJGpzb24gPSBqc29uX2RlY29kZShmaWxlX2dldF9jb250ZW50cyhEQVRBX0ZJTEUpLCB0cnVlKTsKICAgIHJldHVybiBpc19hcnJheSgkanNvbikgPyBhcnJheV9tZXJnZSgkZGVmYXVsdHMsICRqc29uKSA6ICRkZWZhdWx0czsKfQoKZnVuY3Rpb24gc2F2ZV9kYXRhKCRkYXRhKSB7CiAgICBmaWxlX3B1dF9jb250ZW50cyhEQVRBX0ZJTEUsIGpzb25fZW5jb2RlKCRkYXRhLCBKU09OX1VORVNDQVBFRF9VTklDT0RFIHwgSlNPTl9QUkVUVFlfUFJJTlQpLCBMT0NLX0VYKTsKfQoKZnVuY3Rpb24gZmFpbCgkbXNnLCAkY29kZSA9IDQwMSkgewogICAgaHR0cF9yZXNwb25zZV9jb2RlKCRjb2RlKTsKICAgIGVjaG8ganNvbl9lbmNvZGUoWydlcnJvcicgPT4gJG1zZ10sIEpTT05fVU5FU0NBUEVEX1VOSUNPREUpOwogICAgZXhpdDsKfQoKJGFjdGlvbiA9ICRfR0VUWydhY3Rpb24nXSA/PyAnJzsKJG1ldGhvZCA9ICRfU0VSVkVSWydSRVFVRVNUX01FVEhPRCddOwokYm9keSA9IGpzb25fZGVjb2RlKGZpbGVfZ2V0X2NvbnRlbnRzKCdwaHA6Ly9pbnB1dCcpID86ICd7fScsIHRydWUpID86IFtdOwokZGF0YSA9IGxvYWRfZGF0YSgpOwoKaWYgKCRhY3Rpb24gPT09ICdoZWFsdGgnKSB7CiAgICBlY2hvIGpzb25fZW5jb2RlKFsnb2snID0+IHRydWUsICdzZXJ2aWNlJyA9PiAndjc5LWNtc250LXBocCddKTsKICAgIGV4aXQ7Cn0KaWYgKCRhY3Rpb24gPT09ICdkYXRhJykgewogICAgZWNobyBqc29uX2VuY29kZShbJ2FkbWluJyA9PiAhZW1wdHkoJF9TRVNTSU9OWyd2NzlfYWRtaW4nXSksICdzZXR0aW5ncycgPT4gJGRhdGFbJ3NldHRpbmdzJ11dLCBKU09OX1VORVNDQVBFRF9VTklDT0RFKTsKICAgIGV4aXQ7Cn0KaWYgKCRhY3Rpb24gPT09ICdsb2dpbicgJiYgJG1ldGhvZCA9PT0gJ1BPU1QnKSB7CiAgICAkdSA9IHRyaW0oKHN0cmluZykoJGJvZHlbJ3VzZXJuYW1lJ10gPz8gJycpKTsKICAgICRwID0gKHN0cmluZykoJGJvZHlbJ3Bhc3N3b3JkJ10gPz8gJycpOwogICAgaWYgKCR1ICE9PSBERUZBVUxUX1VTRVIgfHwgIXBhc3N3b3JkX3ZlcmlmeSgkcCwgJGRhdGFbJ3Bhc3N3b3JkSGFzaCddKSkgZmFpbCgnVMOgaSBraG/huqNuIGhv4bq3YyBt4bqtdCBraOG6qXUga2jDtG5nIMSRw7puZycpOwogICAgc2Vzc2lvbl9yZWdlbmVyYXRlX2lkKHRydWUpOwogICAgJF9TRVNTSU9OWyd2NzlfYWRtaW4nXSA9IHRydWU7CiAgICBlY2hvIGpzb25fZW5jb2RlKFsnb2snID0+IHRydWUsICd1c2VyJyA9PiBERUZBVUxUX1VTRVJdKTsKICAgIGV4aXQ7Cn0KaWYgKCRhY3Rpb24gPT09ICdsb2dvdXQnICYmICRtZXRob2QgPT09ICdQT1NUJykgewogICAgJF9TRVNTSU9OWyd2NzlfYWRtaW4nXSA9IGZhbHNlOwogICAgZWNobyBqc29uX2VuY29kZShbJ29rJyA9PiB0cnVlXSk7CiAgICBleGl0Owp9CmlmIChlbXB0eSgkX1NFU1NJT05bJ3Y3OV9hZG1pbiddKSkgZmFpbCgnQ2jGsGEgxJHEg25nIG5o4bqtcCBxdeG6o24gdHLhu4snKTsKCmlmICgkYWN0aW9uID09PSAnc2Vzc2lvbicpIHsKICAgIGVjaG8ganNvbl9lbmNvZGUoWydvaycgPT4gdHJ1ZSwgJ3VzZXInID0+IERFRkFVTFRfVVNFUl0pOwogICAgZXhpdDsKfQppZiAoJGFjdGlvbiA9PT0gJ3NlY3Rpb24nICYmICRtZXRob2QgPT09ICdQT1NUJykgewogICAgJHNlY3Rpb24gPSAkYm9keVsnc2VjdGlvbiddID8/ICcnOwogICAgaWYgKCRzZWN0aW9uICE9PSAnc2V0dGluZ3MnIHx8ICFpc19hcnJheSgkYm9keVsnZGF0YSddID8/IG51bGwpKSBmYWlsKCdE4buvIGxp4buHdSBraMO0bmcgaOG7o3AgbOG7hycsIDQwMCk7CiAgICAkZGF0YVsnc2V0dGluZ3MnXSA9IGFycmF5X21lcmdlKCRkYXRhWydzZXR0aW5ncyddLCAkYm9keVsnZGF0YSddKTsKICAgIHNhdmVfZGF0YSgkZGF0YSk7CiAgICBlY2hvIGpzb25fZW5jb2RlKFsnb2snID0+IHRydWUsICdkYXRhJyA9PiAkZGF0YVsnc2V0dGluZ3MnXV0sIEpTT05fVU5FU0NBUEVEX1VOSUNPREUpOwogICAgZXhpdDsKfQppZiAoJGFjdGlvbiA9PT0gJ3Bhc3N3b3JkJyAmJiAkbWV0aG9kID09PSAnUE9TVCcpIHsKICAgICRuZXcgPSAoc3RyaW5nKSgkYm9keVsnbmV3UGFzc3dvcmQnXSA/PyAnJyk7CiAgICBpZiAoc3RybGVuKCRuZXcpIDwgNikgZmFpbCgnTeG6rXQga2jhuql1IG3hu5tpIHBo4bqjaSBjw7Mgw610IG5o4bqldCA2IGvDvSB04buxJywgNDAwKTsKICAgIGlmICghZW1wdHkoJGJvZHlbJ2N1cnJlbnRQYXNzd29yZCddKSAmJiAhcGFzc3dvcmRfdmVyaWZ5KCRib2R5WydjdXJyZW50UGFzc3dvcmQnXSwgJGRhdGFbJ3Bhc3N3b3JkSGFzaCddKSkgZmFpbCgnTeG6rXQga2jhuql1IGhp4buHbiB04bqhaSBraMO0bmcgxJHDum5nJywgNDAwKTsKICAgICRkYXRhWydwYXNzd29yZEhhc2gnXSA9IHBhc3N3b3JkX2hhc2goJG5ldywgUEFTU1dPUkRfREVGQVVMVCk7CiAgICBzYXZlX2RhdGEoJGRhdGEpOwogICAgZWNobyBqc29uX2VuY29kZShbJ29rJyA9PiB0cnVlXSk7CiAgICBleGl0Owp9CmZhaWwoJ0tow7RuZyB0w6xtIHRo4bqleSBlbmRwb2ludCcsIDQwNCk7Cg==
+<?php
+/**
+ * V79 Admin Auth + Config API (PHP)
+ * Đăng nhập quản trị bằng session + password_hash, lưu cấu hình vào admin_data.json
+ * Mặc định: admin / V79@admin2026
+ */
+session_start();
+header('Content-Type: application/json; charset=utf-8');
+
+const DATA_FILE = __DIR__ . '/admin_data.json';
+const DEFAULT_USER = 'admin';
+
+function load_data() {
+    $defaults = [
+        'passwordHash' => password_hash('V79@admin2026', PASSWORD_DEFAULT),
+        'settings' => [
+            'siteName' => 'V79',
+            'hotline' => '07-17-27',
+            'bannerText' => 'TẤT CẢ 1.1.1.1 THẺ CÀO 1V2 ĐỀ CHƯƠNG LỰC LỚN GIẢM GIÁ',
+            'jackpot' => '2 3 5 0 4 5 7 2',
+        ],
+    ];
+    if (!file_exists(DATA_FILE)) return $defaults;
+    $json = json_decode(file_get_contents(DATA_FILE), true);
+    return is_array($json) ? array_merge($defaults, $json) : $defaults;
+}
+
+function save_data($data) {
+    file_put_contents(DATA_FILE, json_encode($data, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), LOCK_EX);
+}
+
+function fail($msg, $code = 401) {
+    http_response_code($code);
+    echo json_encode(['error' => $msg], JSON_UNESCAPED_UNICODE);
+    exit;
+}
+
+$action = $_GET['action'] ?? '';
+$method = $_SERVER['REQUEST_METHOD'];
+$body = json_decode(file_get_contents('php://input') ?: '{}', true) ?: [];
+$data = load_data();
+
+if ($action === 'health') {
+    echo json_encode(['ok' => true, 'service' => 'v79-cmsnt-php']);
+    exit;
+}
+if ($action === 'data') {
+    echo json_encode(['admin' => !empty($_SESSION['v79_admin']), 'settings' => $data['settings']], JSON_UNESCAPED_UNICODE);
+    exit;
+}
+if ($action === 'login' && $method === 'POST') {
+    $u = trim((string)($body['username'] ?? ''));
+    $p = (string)($body['password'] ?? '');
+    if ($u !== DEFAULT_USER || !password_verify($p, $data['passwordHash'])) fail('Tài khoản hoặc mật khẩu không đúng');
+    session_regenerate_id(true);
+    $_SESSION['v79_admin'] = true;
+    echo json_encode(['ok' => true, 'user' => DEFAULT_USER]);
+    exit;
+}
+if ($action === 'logout' && $method === 'POST') {
+    $_SESSION['v79_admin'] = false;
+    echo json_encode(['ok' => true]);
+    exit;
+}
+if (empty($_SESSION['v79_admin'])) fail('Chưa đăng nhập quản trị');
+
+if ($action === 'session') {
+    echo json_encode(['ok' => true, 'user' => DEFAULT_USER]);
+    exit;
+}
+if ($action === 'section' && $method === 'POST') {
+    $section = $body['section'] ?? '';
+    if ($section !== 'settings' || !is_array($body['data'] ?? null)) fail('Dữ liệu không hợp lệ', 400);
+    $data['settings'] = array_merge($data['settings'], $body['data']);
+    save_data($data);
+    echo json_encode(['ok' => true, 'data' => $data['settings']], JSON_UNESCAPED_UNICODE);
+    exit;
+}
+if ($action === 'password' && $method === 'POST') {
+    $new = (string)($body['newPassword'] ?? '');
+    if (strlen($new) < 6) fail('Mật khẩu mới phải có ít nhất 6 ký tự', 400);
+    if (!empty($body['currentPassword']) && !password_verify($body['currentPassword'], $data['passwordHash'])) fail('Mật khẩu hiện tại không đúng', 400);
+    $data['passwordHash'] = password_hash($new, PASSWORD_DEFAULT);
+    save_data($data);
+    echo json_encode(['ok' => true]);
+    exit;
+}
+fail('Không tìm thấy endpoint', 404);

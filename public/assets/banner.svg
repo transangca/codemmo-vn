@@ -1,1 +1,39 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDMwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNreSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwYzRiOGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxYzhlZDYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImdvbGQiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmM2IwIi8+PHN0b3Agb2Zmc2V0PSIwLjUiIHN0b3AtY29sb3I9IiNmZmNmNDciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOThiMTIiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8ZmlsdGVyIGlkPSJnbG93Ij48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSI1IiByZXN1bHQ9ImIiLz48ZmVNZXJnZT48ZmVNZXJnZU5vZGUgaW49ImIiLz48ZmVNZXJnZU5vZGUgaW49IlNvdXJjZUdyYXBoaWMiLz48L2ZlTWVyZ2U+PC9maWx0ZXI+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjMwMCIgZmlsbD0idXJsKCNza3kpIi8+CiAgPGNpcmNsZSBjeD0iMTQwIiBjeT0iMTUwIiByPSIxMTAiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMDkiLz4KICA8Y2lyY2xlIGN4PSIxMDYwIiBjeT0iMTUwIiByPSIxMjAiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMDgiLz4KICA8ZyBvcGFjaXR5PSIwLjQ1IiBmaWxsPSIjZmZlMDY2Ij4KICAgIDxjaXJjbGUgY3g9IjYwIiBjeT0iNTAiIHI9IjQiLz48Y2lyY2xlIGN4PSIyNTAiIGN5PSIzNSIgcj0iMyIvPjxjaXJjbGUgY3g9IjQzMCIgY3k9IjYwIiByPSI1Ii8+CiAgICA8Y2lyY2xlIGN4PSI2NTAiIGN5PSI0MCIgcj0iMyIvPjxjaXJjbGUgY3g9Ijg3MCIgY3k9IjU1IiByPSI0Ii8+PGNpcmNsZSBjeD0iMTEwMCIgY3k9IjQwIiByPSI1Ii8+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1LDUwKSI+CiAgICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjEwMCIgcj0iNTgiIGZpbGw9IiNlNTI1MjEiIHN0cm9rZT0iI2ZmZDE1YyIgc3Ryb2tlLXdpZHRoPSI3Ii8+CiAgICA8ZyBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iOCIgb3BhY2l0eT0iMC45Ij4KICAgICAgPGxpbmUgeDE9IjcwIiB5MT0iNTAiIHgyPSI3MCIgeTI9IjE1MCIvPjxsaW5lIHgxPSIyMCIgeTE9IjEwMCIgeDI9IjEyMCIgeTI9IjEwMCIvPgogICAgICA8bGluZSB4MT0iMzUiIHkxPSI2NSIgeDI9IjEwNSIgeTI9IjEzNSIvPjxsaW5lIHgxPSIxMDUiIHkxPSI2NSIgeDI9IjM1IiB5Mj0iMTM1Ii8+CiAgICA8L2c+CiAgICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjEwMCIgcj0iMTgiIGZpbGw9IiNmZmQxNWMiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPC9nPgogIDx0ZXh0IHg9IjE4NSIgeT0iMTUwIiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssIEltcGFjdCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMjgiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9InVybCgjZ29sZCkiIHN0cm9rZT0iIzdiM2IwMCIgc3Ryb2tlLXdpZHRoPSI2IiBwYWludC1vcmRlcj0ic3Ryb2tlIiBmaWx0ZXI9InVybCgjZ2xvdykiIGxldHRlci1zcGFjaW5nPSItNCI+Vjc5PC90ZXh0PgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyMCw1MikiPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjM3NSIgaGVpZ2h0PSIxOTYiIHJ4PSIyMiIgZmlsbD0iIzA4MWMzYSIgc3Ryb2tlPSIjZmZkMTVjIiBzdHJva2Utd2lkdGg9IjUiIG9wYWNpdHk9IjAuOTIiLz4KICAgIDx0ZXh0IHg9IjE4OCIgeT0iNTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iI2ZmZTA2NiI+VEi6IEPATyAxVjI8L3RleHQ+CiAgICA8dGV4dCB4PSIxODgiIHk9IjEwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsIEJsYWNrLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjUyIiBmb250LXdlaWdodD0iOTAwIiBmaWxsPSIjZmY1YjRhIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIgcGFpbnQtb3JkZXI9InN0cm9rZSI+Nzc3PC90ZXh0PgogICAgPHRleHQgeD0iMTg4IiB5PSIxNjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmZmZiI+EMAgQ0ivoE5HIEzwQyBM2k48L3RleHQ+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkyNSw2MCkiPgogICAgPGNpcmNsZSBjeD0iMTE1IiBjeT0iOTAiIHI9Ijg4IiBmaWxsPSIjZmYyZTJlIiBzdHJva2U9IiNmZmQxNWMiIHN0cm9rZS13aWR0aD0iOCIvPgogICAgPGNpcmNsZSBjeD0iMTE1IiBjeT0iOTAiIHI9IjcwIiBmaWxsPSIjZmZmN2Q2Ii8+CiAgICA8dGV4dCB4PSIxMTUiIHk9Ijc2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNkNjFmMWYiPjA3LTE3LTI3PC90ZXh0PgogICAgPHRleHQgeD0iMTE1IiB5PSIxMTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iIzEyM2M3MiI+Q09OIE1VQSBMVVhBPC90ZXh0PgogIDwvZz4KPC9zdmc+Cg==
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c4b8a"/><stop offset="1" stop-color="#1c8ed6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3b0"/><stop offset="0.5" stop-color="#ffcf47"/><stop offset="1" stop-color="#e98b12"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" fill="url(#sky)"/>
+  <circle cx="140" cy="150" r="110" fill="#ffffff" opacity="0.09"/>
+  <circle cx="1060" cy="150" r="120" fill="#ffffff" opacity="0.08"/>
+  <g opacity="0.45" fill="#ffe066">
+    <circle cx="60" cy="50" r="4"/><circle cx="250" cy="35" r="3"/><circle cx="430" cy="60" r="5"/>
+    <circle cx="650" cy="40" r="3"/><circle cx="870" cy="55" r="4"/><circle cx="1100" cy="40" r="5"/>
+  </g>
+  <g transform="translate(15,50)">
+    <circle cx="70" cy="100" r="58" fill="#e52521" stroke="#ffd15c" stroke-width="7"/>
+    <g stroke="#fff" stroke-width="8" opacity="0.9">
+      <line x1="70" y1="50" x2="70" y2="150"/><line x1="20" y1="100" x2="120" y2="100"/>
+      <line x1="35" y1="65" x2="105" y2="135"/><line x1="105" y1="65" x2="35" y2="135"/>
+    </g>
+    <circle cx="70" cy="100" r="18" fill="#ffd15c" stroke="#fff" stroke-width="4"/>
+  </g>
+  <text x="185" y="150" font-family="Arial Black, Impact, sans-serif" font-size="128" font-weight="900" fill="url(#gold)" stroke="#7b3b00" stroke-width="6" paint-order="stroke" filter="url(#glow)" letter-spacing="-4">V79</text>
+  <g transform="translate(520,52)">
+    <rect x="0" y="0" width="375" height="196" rx="22" fill="#081c3a" stroke="#ffd15c" stroke-width="5" opacity="0.92"/>
+    <text x="188" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#ffe066">THº CÀO 1V2</text>
+    <text x="188" y="108" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="52" font-weight="900" fill="#ff5b4a" stroke="#fff" stroke-width="2" paint-order="stroke">777</text>
+    <text x="188" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">À CH¯ NG LðC LÚN</text>
+  </g>
+  <g transform="translate(925,60)">
+    <circle cx="115" cy="90" r="88" fill="#ff2e2e" stroke="#ffd15c" stroke-width="8"/>
+    <circle cx="115" cy="90" r="70" fill="#fff7d6"/>
+    <text x="115" y="76" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="34" font-weight="900" fill="#d61f1f">07-17-27</text>
+    <text x="115" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="900" fill="#123c72">CON MUA LUXA</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c4b8a"/><stop offset="1" stop-color="#1c8ed6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3b0"/><stop offset="0.5" stop-color="#ffcf47"/><stop offset="1" stop-color="#e98b12"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" fill="url(#sky)"/>
+  <circle cx="140" cy="150" r="110" fill="#ffffff" opacity="0.09"/>
+  <circle cx="1060" cy="150" r="120" fill="#ffffff" opacity="0.08"/>
+  <g opacity="0.45" fill="#ffe066">
+    <circle cx="60" cy="50" r="4"/><circle cx="250" cy="35" r="3"/><circle cx="430" cy="60" r="5"/>
+    <circle cx="650" cy="40" r="3"/><circle cx="870" cy="55" r="4"/><circle cx="1100" cy="40" r="5"/>
+  </g>
+  <g transform="translate(15,50)">
+    <circle cx="70" cy="100" r="58" fill="#e52521" stroke="#ffd15c" stroke-width="7"/>
+    <g stroke="#fff" stroke-width="8" opacity="0.9">
+      <line x1="70" y1="50" x2="70" y2="150"/><line x1="20" y1="100" x2="120" y2="100"/>
+      <line x1="35" y1="65" x2="105" y2="135"/><line x1="105" y1="65" x2="35" y2="135"/>
+    </g>
+    <circle cx="70" cy="100" r="18" fill="#ffd15c" stroke="#fff" stroke-width="4"/>
+  </g>
+  <text x="185" y="150" font-family="Arial Black, Impact, sans-serif" font-size="128" font-weight="900" fill="url(#gold)" stroke="#7b3b00" stroke-width="6" paint-order="stroke" filter="url(#glow)" letter-spacing="-4">V79</text>
+  <g transform="translate(520,52)">
+    <rect x="0" y="0" width="375" height="196" rx="22" fill="#081c3a" stroke="#ffd15c" stroke-width="5" opacity="0.92"/>
+    <text x="188" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#ffe066">THº CÀO 1V2</text>
+    <text x="188" y="108" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="52" font-weight="900" fill="#ff5b4a" stroke="#fff" stroke-width="2" paint-order="stroke">777</text>
+    <text x="188" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">À CH¯ NG LðC LÚN</text>
+  </g>
+  <g transform="translate(925,60)">
+    <circle cx="115" cy="90" r="88" fill="#ff2e2e" stroke="#ffd15c" stroke-width="8"/>
+    <circle cx="115" cy="90" r="70" fill="#fff7d6"/>
+    <text x="115" y="76" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="34" font-weight="900" fill="#d61f1f">07-17-27</text>
+    <text x="115" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="900" fill="#123c72">CON MUA LUXA</text>
+  </g>
+</svg>

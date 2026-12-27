@@ -1,1 +1,79 @@
-PGJvZHkgY2xhc3M9J2luZGV4IG5ldy15ZWFyIGlzLWhvbWUgaXMtbXVsdGlwbGUnPgo8ZGl2IGlkPSdvdXRlci13cmFwcGVyJz4KCiAgPCEtLSBUT1AgQkFSIC0tPgogIDxkaXYgY2xhc3M9J3Y3OS10b3BiYXInPgogICAgPGRpdiBjbGFzcz0ndjc5LWNvbnRhaW5lciB2NzktdG9wYmFyLWlubmVyJz4KICAgICAgPGRpdiBjbGFzcz0ndjc5LXRvcC1wcm9tbyc+PG1hcnF1ZWUgc2Nyb2xsYW1vdW50PSc1Jz5U4bqkVCBD4bqiIDEuMS4xLjEgVEjhurogQ8OATyAxVjIgxJDhu4AgQ0jGr8agTkcgTOG7sEMgTOG7mk4gR0nhuqJNIEdJw4EgwrcgVOG6tk5HIENPREUgMMSQIEdI4buKIENIw5ogSOG7mCDEkOG7lEkgUVXDgDwvbWFycXVlZT48L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0ndjc5LXRvcC1hY3Rpb25zJz4KICAgICAgICA8YSBjbGFzcz0ndjc5LWJ0biB2NzktYnRuLWJsdWUnIGhyZWY9JyNuYXAtdGllbicgZGF0YS1tb2RhbD0nbW9kYWwtbmFwJz48aSBjbGFzcz0nZmFzIGZhLWNyZWRpdC1jYXJkJz48L2k+IE7huqBQIFRJ4buATjwvYT4KICAgICAgICA8YSBjbGFzcz0ndjc5LWJ0biB2NzktYnRuLXJlZCcgaHJlZj0nI3J1dC10aWVuJyBkYXRhLW1vZGFsPSdtb2RhbC1ydXQnPjxpIGNsYXNzPSdmYXMgZmEtbW9uZXktYmlsbC13YXZlJz48L2k+IFLDmlQgVEnhu4BOPC9hPgogICAgICAgIDxkaXYgY2xhc3M9J3Y3OS11c2VyJz4KICAgICAgICAgIDxpbWcgc3JjPSdhc3NldHMvYXZhdGFyLnN2ZycgYWx0PSd1c2VyJz4KICAgICAgICAgIDxkaXY+PGI+a2jDtG5nIMSRxINuZyBuaOG6rXA8L2I+PHNtYWxsIGRhdGEtb3Blbj0nbW9kYWwtbG9naW4nPsSQxINuZyBuaOG6rXAgLyDEkMSDbmcga8O9PC9zbWFsbD48L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8YSBjbGFzcz0ndjc5LXZpcCcgaHJlZj0nIyc+VklQIDxiPjE8L2I+IDxpIGNsYXNzPSdmYXMgZmEtY3Jvd24nPjwvaT48L2E+CiAgICAgICAgPGJ1dHRvbiBjbGFzcz0ndjc5LWFkbWluLWJ0bicgdHlwZT0nYnV0dG9uJyBkYXRhLW1vZGFsPSdtb2RhbC1sb2dpbic+PGkgY2xhc3M9J2ZhcyBmYS11c2VyLXNoaWVsZCc+PC9pPiBBRE1JTjwvYnV0dG9uPgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2PgoKICA8IS0tIEhFQURFUiAtLT4KICA8aGVhZGVyIGlkPSdoZWFkZXItd3JhcHBlcicgY2xhc3M9J3Y3OS1oZWFkZXInPgogICAgPGRpdiBjbGFzcz0ndjc5LWNvbnRhaW5lciB2NzktaGVhZGVyLWlubmVyJz4KICAgICAgPGEgY2xhc3M9J3Y3OS1sb2dvJyBocmVmPScvJyB0aXRsZT0nVjc5Jz48aW1nIHNyYz0nYXNzZXRzL2Jhbm5lci5zdmcnIGFsdD0nVjc5Jz48L2E+CiAgICAgIDxkaXYgY2xhc3M9J3Y3OS1ob3RsaW5lJz48c3Bhbj5IT1RMSU5FPC9zcGFuPjxiPjA3LTE3LTI3PC9iPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSd2Nzktc2VhcmNoJz4KICAgICAgICA8Zm9ybSBhY3Rpb249JyMnIG1ldGhvZD0nZ2V0JyBvbnN1Ym1pdD0ncmV0dXJuIGZhbHNlOyc+CiAgICAgICAgICA8aW5wdXQgdHlwZT0ndGV4dCcgcGxhY2Vob2xkZXI9J1TDrG0ga2nhur9tIGdhbWUsIMSR4bqhaSBsw70uLi4nIGFyaWEtbGFiZWw9J1TDrG0ga2nhur9tJz4KICAgICAgICAgIDxidXR0b24gdHlwZT0nc3VibWl0Jz48aSBjbGFzcz0nZmFzIGZhLXNlYXJjaCc+PC9pPjwvYnV0dG9uPgogICAgICAgIDwvZm9ybT4KICAgICAgPC9kaXY+CiAgICAgIDxhIGNsYXNzPSd2NzktYnRuIHY3OS1idG4tZ29sZCcgaHJlZj0nIycgZGF0YS1tb2RhbD0nbW9kYWwtZGFzaGJvYXJkJz48aSBjbGFzcz0nZmFzIGZhLWNoYXJ0LWxpbmUnPjwvaT4gVFJVTkcgVMOCTSDEkOG6oEkgTMOdPC9hPgogICAgPC9kaXY+CiAgPC9oZWFkZXI+CgogIDwhLS0gTkFWIC0tPgogIDxkaXYgaWQ9J25hdi13cmFwcGVyJyBjbGFzcz0ndjc5LW5hdic+CiAgICA8ZGl2IGNsYXNzPSd2NzktY29udGFpbmVyJz4KICAgICAgPG5hdiBjbGFzcz0ndjc5LW1lbnUnPgogICAgICAgIDxhIGNsYXNzPSdhY3RpdmUnIGhyZWY9Jy8nPjxpIGNsYXNzPSdmYXMgZmEtaG9tZSc+PC9pPiBUUkFORyBDSOG7pjwvYT4KICAgICAgICA8YSBocmVmPScjZGFpLWx5JyBkYXRhLW1vZGFsPSdtb2RhbC1kYXNoYm9hcmQnPsSQ4bqgSSBMw508L2E+CiAgICAgICAgPGEgaHJlZj0nI25hcHRpZW4nPk7huqBQIFRJ4buATjwvYT4KICAgICAgICA8YSBocmVmPScjYmFuY2EnPkLhuq5OIEPDgTwvYT4KICAgICAgICA8YSBocmVmPScjZ2FtZWhvdCc+R0FNRSBIT1Q8L2E+CiAgICAgICAgPGEgaHJlZj0nI3Rob25nYmFvJz5USMOUTkcgQsOBTzwvYT4KICAgICAgICA8YSBocmVmPScjdGhldGhhbyc+VEjhu4IgVEhBTzwvYT4KICAgICAgICA8YSBocmVmPScjeG9zbyc+WOG7lCBT4buQPC9hPgogICAgICAgIDxhIGhyZWY9JyNraWVudGh1Yyc+S0nhur5OIFRI4buoQyBNTU88L2E+CiAgICAgICAgPGEgaHJlZj0nI2h1b25nZGFuJz5Ixq/hu5pORyBE4bqqTjwvYT4KICAgICAgPC9uYXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KCiAgPCEtLSBIRVJPIEJBTk5FUiAtLT4KICA8c2VjdGlvbiBjbGFzcz0ndjc5LWhlcm8nPgogICAgPGRpdiBjbGFzcz0ndjc5LWNvbnRhaW5lciB2NzktaGVyby1pbm5lcic+CiAgICAgIDxkaXYgY2xhc3M9J3Y3OS1oZXJvLWNvcHknPgogICAgICAgIDxkaXYgY2xhc3M9J3Y3OS1oZXJvLWxvZ28nPlY8c3Bhbj43OTwvc3Bhbj48L2Rpdj4KICAgICAgICA8aDE+VEhJ4bq+VCBL4bq+IFdFQlNJVEUgTU1PPC9oMT4KICAgICAgICA8cD5U4buxIMSR4buZbmcgaMOzYSBxdXkgdHLDrG5oIGtp4bq/bSB0aeG7gW4gb25saW5lIGPhu6dhIGLhuqFuIMK3IE7huqFwIHRo4bq7IHThu6ljIHRow6wgwrcgR2FtZSBob3QgbeG7l2kgbmfDoHk8L3A+CiAgICAgICAgPGRpdiBjbGFzcz0ndjc5LWhlcm8tYWN0aW9ucyc+CiAgICAgICAgICA8YnV0dG9uIGNsYXNzPSd2NzktY3RhJyB0eXBlPSdidXR0b24nIGRhdGEtbW9kYWw9J21vZGFsLWRhc2hib2FyZCc+WEVNIFRSVU5HIFTDgk0gxJDhuqBJIEzDnTwvYnV0dG9uPgogICAgICAgICAgPGJ1dHRvbiBjbGFzcz0ndjc5LWN0YSB2NzktY3RhLW91dGxpbmUnIHR5cGU9J2J1dHRvbicgZGF0YS1tb2RhbD0nbW9kYWwtbG9naW4nPsSQxIJORyBOSOG6rFAgQURNSU48L2J1dHRvbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9J3Y3OS1oZXJvLWFydCc+CiAgICAgICAgPGltZyBzcmM9J2Fzc2V0cy9qYWNrcG90LnN2ZycgYWx0PSdKYWNrcG90IFY3OSc+CiAgICAgICAgPGRpdiBjbGFzcz0ndjc5LWphY2twb3QtbGl2ZSc+PHNtYWxsPkpBQ0tQT1QgxJBBTkcgQ0jhuqBZPC9zbWFsbD48YiBpZD0nbGl2ZS1qYWNrcG90Jz4yIDMgNSAwIDQgNSA3IDI8L2I+PC9kaXY+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgPC9zZWN0aW9uPgoKICA8IS0tIFRSVVNUIFNUUklQIC0tPgogIDxzZWN0aW9uIGNsYXNzPSd2NzktdHJ1c3Qgdjc5LWNvbnRhaW5lcic+CiAgICA8ZGl2IGNsYXNzPSd2NzktdHJ1c3QtY2FyZCc+PGkgY2xhc3M9J2ZhcyBmYS1zaGllbGQtYWx0Jz48L2k+PGRpdj48Yj5USMavxqBORyBISeG7hlUgVVkgVMONTjwvYj48cD5DaOG6pXQgbMaw4bujbmcgaMOgbmcgxJHhuqd1IHRyb25nIGzEqW5oIHbhu7FjIGN1bmcgY+G6pXAgbcOjIG5ndeG7k248L3A+PC9kaXY+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSd2NzktdHJ1c3QtY2FyZCc+PGkgY2xhc3M9J2ZhcyBmYS1ib3gtb3Blbic+PC9pPjxkaXY+PGI+xJBBIEThuqBORyBT4bqiTiBQSOG6qE08L2I+PHA+Q2FzaW5vLCBUaOG6uyBjw6BvLCBO4bqhcCB0aeG7gW4sIELhuq9uIGPDoSwgR2FtZSBiw6BpIMSR4bqneSDEkeG7pzwvcD48L2Rpdj48L2Rpdj4KICAgIDxkaXYgY2xhc3M9J3Y3OS10cnVzdC1jYXJkJz48aSBjbGFzcz0nZmFzIGZhLWxvY2snPjwvaT48ZGl2PjxiPkFOIE5JTkggQuG6ok8gTeG6rFQ8L2I+PHA+xJDhuqNtIGLhuqNvIGFuIHRvw6BuIHR1eeG7h3QgxJHhu5FpIGNobyBuZ8aw4budaSBjaMahaTwvcD48L2Rpdj48L2Rpdj4KICAgIDxkaXYgY2xhc3M9J3Y3OS10cnVzdC1jYXJkJz48aSBjbGFzcz0nZmFzIGZhLWJvbHQnPjwvaT48ZGl2PjxiPkdJQU8gROG7ikNIIE5IQU5IIENIw5NORzwvYj48cD5I4buXIHRy4bujIG7huqFwIHLDunQgdOG7sSDEkeG7mW5nIDI0LzcgcXVhIHRo4bq7IGPDoG8sIHbDrSDEkWnhu4duIHThu608L3A+PC9kaXY+PC9kaXY+CiAgPC9zZWN0aW9uPgo=
+<body class='index new-year is-home is-multiple'>
+<div id='outer-wrapper'>
+
+  <!-- TOP BAR -->
+  <div class='v79-topbar'>
+    <div class='v79-container v79-topbar-inner'>
+      <div class='v79-top-promo'><marquee scrollamount='5'>TẤT CẢ 1.1.1.1 THẺ CÀO 1V2 ĐỀ CHƯƠNG LỰC LỚN GIẢM GIÁ · TẶNG CODE 0Đ GHỊ CHÚ HỘ ĐỔI QUÀ</marquee></div>
+      <div class='v79-top-actions'>
+        <a class='v79-btn v79-btn-blue' href='#nap-tien' data-modal='modal-nap'><i class='fas fa-credit-card'></i> NẠP TIỀN</a>
+        <a class='v79-btn v79-btn-red' href='#rut-tien' data-modal='modal-rut'><i class='fas fa-money-bill-wave'></i> RÚT TIỀN</a>
+        <div class='v79-user'>
+          <img src='assets/avatar.svg' alt='user'>
+          <div><b>không đăng nhập</b><small data-open='modal-login'>Đăng nhập / Đăng ký</small></div>
+        </div>
+        <a class='v79-vip' href='#'>VIP <b>1</b> <i class='fas fa-crown'></i></a>
+        <button class='v79-admin-btn' type='button' data-modal='modal-login'><i class='fas fa-user-shield'></i> ADMIN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header id='header-wrapper' class='v79-header'>
+    <div class='v79-container v79-header-inner'>
+      <a class='v79-logo' href='/' title='V79'><img src='assets/banner.svg' alt='V79'></a>
+      <div class='v79-hotline'><span>HOTLINE</span><b>07-17-27</b></div>
+      <div class='v79-search'>
+        <form action='#' method='get' onsubmit='return false;'>
+          <input type='text' placeholder='Tìm kiếm game, đại lý...' aria-label='Tìm kiếm'>
+          <button type='submit'><i class='fas fa-search'></i></button>
+        </form>
+      </div>
+      <a class='v79-btn v79-btn-gold' href='#' data-modal='modal-dashboard'><i class='fas fa-chart-line'></i> TRUNG TÂM ĐẠI LÝ</a>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <div id='nav-wrapper' class='v79-nav'>
+    <div class='v79-container'>
+      <nav class='v79-menu'>
+        <a class='active' href='/'><i class='fas fa-home'></i> TRANG CHỦ</a>
+        <a href='#dai-ly' data-modal='modal-dashboard'>ĐẠI LÝ</a>
+        <a href='#naptien'>NẠP TIỀN</a>
+        <a href='#banca'>BẮN CÁ</a>
+        <a href='#gamehot'>GAME HOT</a>
+        <a href='#thongbao'>THÔNG BÁO</a>
+        <a href='#thethao'>THỂ THAO</a>
+        <a href='#xoso'>XỔ SỐ</a>
+        <a href='#kienthuc'>KIẾN THỨC MMO</a>
+        <a href='#huongdan'>HƯỚNG DẪN</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- HERO BANNER -->
+  <section class='v79-hero'>
+    <div class='v79-container v79-hero-inner'>
+      <div class='v79-hero-copy'>
+        <div class='v79-hero-logo'>V<span>79</span></div>
+        <h1>THIẾT KẾ WEBSITE MMO</h1>
+        <p>Tự động hóa quy trình kiếm tiền online của bạn · Nạp thẻ tức thì · Game hot mỗi ngày</p>
+        <div class='v79-hero-actions'>
+          <button class='v79-cta' type='button' data-modal='modal-dashboard'>XEM TRUNG TÂM ĐẠI LÝ</button>
+          <button class='v79-cta v79-cta-outline' type='button' data-modal='modal-login'>ĐĂNG NHẬP ADMIN</button>
+        </div>
+      </div>
+      <div class='v79-hero-art'>
+        <img src='assets/jackpot.svg' alt='Jackpot V79'>
+        <div class='v79-jackpot-live'><small>JACKPOT ĐANG CHẠY</small><b id='live-jackpot'>2 3 5 0 4 5 7 2</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class='v79-trust v79-container'>
+    <div class='v79-trust-card'><i class='fas fa-shield-alt'></i><div><b>THƯƠNG HIỆU UY TÍN</b><p>Chất lượng hàng đầu trong lĩnh vực cung cấp mã nguồn</p></div></div>
+    <div class='v79-trust-card'><i class='fas fa-box-open'></i><div><b>ĐA DẠNG SẢN PHẨM</b><p>Casino, Thẻ cào, Nạp tiền, Bắn cá, Game bài đầy đủ</p></div></div>
+    <div class='v79-trust-card'><i class='fas fa-lock'></i><div><b>AN NINH BẢO MẬT</b><p>Đảm bảo an toàn tuyệt đối cho người chơi</p></div></div>
+    <div class='v79-trust-card'><i class='fas fa-bolt'></i><div><b>GIAO DỊCH NHANH CHÓNG</b><p>Hỗ trợ nạp rút tự động 24/7 qua thẻ cào, ví điện tử</p></div></div>
+  </section>

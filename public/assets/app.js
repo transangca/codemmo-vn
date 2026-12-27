@@ -1,1 +1,154 @@
-LyogVjc5IFBvcnRhbCBVSSArIEFkbWluIGF1dGhlbnRpY2F0aW9uIChQSFAvTm9kZS1jb21wYXRpYmxlIHN0YXRpYyBmcm9udGVuZCkgKi8KKGZ1bmN0aW9uICgpIHsKICBjb25zdCAkID0gKHMsIHIgPSBkb2N1bWVudCkgPT4gci5xdWVyeVNlbGVjdG9yKHMpOwogIGNvbnN0ICQkID0gKHMsIHIgPSBkb2N1bWVudCkgPT4gWy4uLnIucXVlcnlTZWxlY3RvckFsbChzKV07CiAgY29uc3QgQVBJX0JBU0UgPSAod2luZG93LlY3OV9BUEkgfHwgJ2FwaS5waHAnKS5yZXBsYWNlKC9cLyQvLCAnJyk7CiAgbGV0IGF1dGhlZCA9IGZhbHNlOwoKICBjb25zdCBhcGkgPSBhc3luYyAocGF0aCwgb3B0cyA9IHt9KSA9PiB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaChBUElfQkFTRSArIHBhdGgsIHsKICAgICAgY3JlZGVudGlhbHM6ICdpbmNsdWRlJywKICAgICAgaGVhZGVyczogeyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nLCAuLi4ob3B0cy5oZWFkZXJzIHx8IHt9KSB9LAogICAgICAuLi5vcHRzLAogICAgfSk7CiAgICBjb25zdCBkYXRhID0gYXdhaXQgcmVzLmpzb24oKS5jYXRjaCgoKSA9PiAoe30pKTsKICAgIGlmICghcmVzLm9rKSB0aHJvdyBuZXcgRXJyb3IoZGF0YS5lcnJvciB8fCAoJ0hUVFAgJyArIHJlcy5zdGF0dXMpKTsKICAgIHJldHVybiBkYXRhOwogIH07CgogIGNvbnN0IHRvYXN0ID0gKG1zZywgZXJyKSA9PiB7CiAgICBjb25zdCB3cmFwID0gJCgnI3Y3OS10b2FzdCcpOwogICAgaWYgKCF3cmFwKSByZXR1cm47CiAgICBjb25zdCBkID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnZGl2Jyk7CiAgICBpZiAoZXJyKSBkLmNsYXNzTmFtZSA9ICdlcnInOwogICAgZC50ZXh0Q29udGVudCA9IG1zZzsKICAgIHdyYXAuYXBwZW5kQ2hpbGQoZCk7CiAgICBzZXRUaW1lb3V0KCgpID0+IGQucmVtb3ZlKCksIDMyMDApOwogIH07CgogIGZ1bmN0aW9uIG9wZW4oaWQpIHsKICAgICQkKCcudjc5LW1vZGFsJykuZm9yRWFjaCgobSkgPT4gbS5jbGFzc0xpc3QucmVtb3ZlKCdvcGVuJykpOwogICAgY29uc3QgbSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKGlkKTsKICAgIGlmIChtKSBtLmNsYXNzTGlzdC5hZGQoJ29wZW4nKTsKICAgIGRvY3VtZW50LmJvZHkuc3R5bGUub3ZlcmZsb3cgPSAnaGlkZGVuJzsKICB9CiAgZnVuY3Rpb24gY2xvc2UoKSB7CiAgICAkJCgnLnY3OS1tb2RhbCcpLmZvckVhY2goKG0pID0+IG0uY2xhc3NMaXN0LnJlbW92ZSgnb3BlbicpKTsKICAgIGRvY3VtZW50LmJvZHkuc3R5bGUub3ZlcmZsb3cgPSAnJzsKICB9CgogIGRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJywgKGUpID0+IHsKICAgIGNvbnN0IG9wZW5lciA9IGUudGFyZ2V0LmNsb3Nlc3QoJ1tkYXRhLW1vZGFsXScpOwogICAgaWYgKG9wZW5lcikgeyBlLnByZXZlbnREZWZhdWx0KCk7IG9wZW4ob3BlbmVyLmRhdGFzZXQubW9kYWwpOyByZXR1cm47IH0KICAgIGlmIChlLnRhcmdldC5jbG9zZXN0KCdbZGF0YS1jbG9zZV0nKSB8fCBlLnRhcmdldC5jbGFzc0xpc3QuY29udGFpbnMoJ3Y3OS1tb2RhbCcpKSB7IGNsb3NlKCk7IHJldHVybjsgfQogICAgY29uc3QgdGFiID0gZS50YXJnZXQuY2xvc2VzdCgnW2RhdGEtY29sXScpOwogICAgaWYgKHRhYikgewogICAgICAkJCgnLnY3OS1kYXNoLXRhYnMgYnV0dG9uJykuZm9yRWFjaCgoYikgPT4gYi5jbGFzc0xpc3QudG9nZ2xlKCdhY3RpdmUnLCBiID09PSB0YWIpKTsKICAgICAgY29uc3QgdGFibGUgPSAkKCcudjc5LWRhc2gtdGFibGUnKTsKICAgICAgdGFibGUuY2xhc3NMaXN0LnRvZ2dsZSgnaGlkZS1kYXknLCB0YWIuZGF0YXNldC5jb2wgPT09ICdtb250aCcpOwogICAgICB0YWJsZS5jbGFzc0xpc3QudG9nZ2xlKCdoaWRlLW1vbnRoJywgdGFiLmRhdGFzZXQuY29sID09PSAnZGF5Jyk7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGNvbnN0IGF0YWIgPSBlLnRhcmdldC5jbG9zZXN0KCdbZGF0YS10YWJdJyk7CiAgICBpZiAoYXRhYikgewogICAgICAkJCgnLnY3OS1hZG1pbi1uYXYgYnV0dG9uJykuZm9yRWFjaCgoYikgPT4gYi5jbGFzc0xpc3QudG9nZ2xlKCdhY3RpdmUnLCBiID09PSBhdGFiKSk7CiAgICAgICQkKCcudjc5LWFkbWluLXRhYicpLmZvckVhY2goKHApID0+IHAuY2xhc3NMaXN0LnRvZ2dsZSgnYWN0aXZlJywgcC5pZCA9PT0gYXRhYi5kYXRhc2V0LnRhYikpOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoZS50YXJnZXQuY2xvc2VzdCgnLnY3OS1wcm9kdWN0LCAudjc5LW1pbmktY2FyZCBidXR0b24nKSkgdG9hc3QoJ8SQYW5nIHThuqNpIGdhbWUuLi4nKTsKICB9KTsKICBkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdrZXlkb3duJywgKGUpID0+IHsgaWYgKGUua2V5ID09PSAnRXNjYXBlJykgY2xvc2UoKTsgfSk7CgogIC8vIExpdmUgY2xvY2sgKyBhbmltYXRlZCBqYWNrcG90IChnaeG7ryBuZ3V5w6puIGNodXnhu4NuIMSR4buZbmcpCiAgbGV0IHRpY2sgPSAwOwogIHNldEludGVydmFsKCgpID0+IHsKICAgIHRpY2srKzsKICAgIGNvbnN0IGMgPSAkKCcjbGl2ZS1jbG9jaycpOwogICAgaWYgKGMpIHsKICAgICAgY29uc3QgZCA9IG5ldyBEYXRlKCk7CiAgICAgIGMudGV4dENvbnRlbnQgPSBbZC5nZXRIb3VycygpLCBkLmdldE1pbnV0ZXMoKSwgZC5nZXRTZWNvbmRzKCldLm1hcCgobikgPT4gU3RyaW5nKG4pLnBhZFN0YXJ0KDIsICcwJykpLmpvaW4oJzonKTsKICAgIH0KICAgIGNvbnN0IGpwID0gJCgnI2xpdmUtamFja3BvdCcpOwogICAgaWYgKGpwICYmIHRpY2sgJSA0ID09PSAwKSB7CiAgICAgIGNvbnN0IGFyciA9IChqcC50ZXh0Q29udGVudCB8fCAnMjM1MDQ1NzInKS5yZXBsYWNlKC9ccy9nLCAnJykuc3BsaXQoJycpOwogICAgICBjb25zdCBpID0gTWF0aC5mbG9vcihNYXRoLnJhbmRvbSgpICogYXJyLmxlbmd0aCk7CiAgICAgIGFycltpXSA9IFN0cmluZygoTnVtYmVyKGFycltpXSkgKyAxKSAlIDEwKTsKICAgICAganAudGV4dENvbnRlbnQgPSBhcnIuam9pbignICcpOwogICAgICBjb25zdCBjZmcgPSAkKCcjY2ZnLWphY2twb3QnKTsgaWYgKGNmZykgY2ZnLnZhbHVlID0ganAudGV4dENvbnRlbnQ7CiAgICB9CiAgfSwgMTAwMCk7CgogIC8vIEFkbWluIGxvZ2luCiAgY29uc3QgZm9ybSA9ICQoJyNhZG1pbi1sb2dpbi1mb3JtJyk7CiAgaWYgKGZvcm0pIGZvcm0uYWRkRXZlbnRMaXN0ZW5lcignc3VibWl0JywgYXN5bmMgKGUpID0+IHsKICAgIGUucHJldmVudERlZmF1bHQoKTsKICAgIGNvbnN0IGVyciA9ICQoJyNsb2dpbi1lcnInKTsKICAgIGVyci50ZXh0Q29udGVudCA9ICcnOwogICAgY29uc3QgYnRuID0gZm9ybS5xdWVyeVNlbGVjdG9yKCdidXR0b24nKTsKICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB0cnkgewogICAgICBhd2FpdCBhcGkoJy9hcGkvYWRtaW4vbG9naW4nLCB7IG1ldGhvZDogJ1BPU1QnLCBib2R5OiBKU09OLnN0cmluZ2lmeSh7CiAgICAgICAgdXNlcm5hbWU6IGZvcm0udXNlcm5hbWUudmFsdWUudHJpbSgpLCBwYXNzd29yZDogZm9ybS5wYXNzd29yZC52YWx1ZSwKICAgICAgfSkgfSk7CiAgICAgIGF1dGhlZCA9IHRydWU7CiAgICAgIGNsb3NlKCk7CiAgICAgIHRvYXN0KCfEkMSDbmcgbmjhuq1wIHF14bqjbiB0cuG7iyB0aMOgbmggY8O0bmcnKTsKICAgICAgb3BlbignbW9kYWwtYWRtaW4nKTsKICAgICAgc3luY0NvbmZpZygpOwogICAgfSBjYXRjaCAoZXgpIHsgZXJyLnRleHRDb250ZW50ID0gZXgubWVzc2FnZTsgfQogICAgZmluYWxseSB7IGJ0bi5kaXNhYmxlZCA9IGZhbHNlOyB9CiAgfSk7CgogIGNvbnN0IG91dCA9ICQoJyNhZG1pbi1sb2dvdXQnKTsKICBpZiAob3V0KSBvdXQuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCBhc3luYyAoKSA9PiB7CiAgICB0cnkgeyBhd2FpdCBhcGkoJy9hcGkvYWRtaW4vbG9nb3V0JywgeyBtZXRob2Q6ICdQT1NUJyB9KTsgfSBjYXRjaCAoXykge30KICAgIGF1dGhlZCA9IGZhbHNlOwogICAgY2xvc2UoKTsKICAgIHRvYXN0KCfEkMOjIMSRxINuZyB4deG6pXQnKTsKICB9KTsKCiAgYXN5bmMgZnVuY3Rpb24gc3luY0NvbmZpZygpIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IGRhdGEgPSBhd2FpdCBhcGkoJy9hcGkvZGF0YScpOwogICAgICBpZiAoZGF0YS5zZXR0aW5ncykgewogICAgICAgIGlmIChkYXRhLnNldHRpbmdzLmJhbm5lclRleHQpICQoJy52NzktdG9wLXByb21vIG1hcnF1ZWUnKS50ZXh0Q29udGVudCA9IGRhdGEuc2V0dGluZ3MuYmFubmVyVGV4dCArICcgwrcgVOG6tk5HIENPREUgMMSQIEdI4buKIENIw5ogSOG7mCDEkOG7lEkgUVXDgCc7CiAgICAgICAgaWYgKGRhdGEuc2V0dGluZ3MuamFja3BvdCkgJCgnI2xpdmUtamFja3BvdCcpLnRleHRDb250ZW50ID0gZGF0YS5zZXR0aW5ncy5qYWNrcG90OwogICAgICB9CiAgICB9IGNhdGNoIChfKSB7IC8qIGNo4bqheSDEkeG7mWMgbOG6rXAga2hpIGtow7RuZyBjw7MgYmFja2VuZCAqLyB9CiAgfQoKICBjb25zdCBzYXZlQ2ZnID0gJCgnI2NmZy1zYXZlJyk7CiAgaWYgKHNhdmVDZmcpIHNhdmVDZmcuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLCBhc3luYyAoKSA9PiB7CiAgICB0cnkgewogICAgICBhd2FpdCBhcGkoJy9hcGkvYWRtaW4vc2VjdGlvbicsIHsgbWV0aG9kOiAnUE9TVCcsIGJvZHk6IEpTT04uc3RyaW5naWZ5KHsgc2VjdGlvbjogJ3NldHRpbmdzJywgZGF0YTogewogICAgICAgIHNpdGVOYW1lOiAkKCcjY2ZnLXNpdGUnKS52YWx1ZSwgaG90bGluZTogJCgnI2NmZy1ob3RsaW5lJykudmFsdWUsCiAgICAgICAgYmFubmVyVGV4dDogJCgnI2NmZy1iYW5uZXInKS52YWx1ZSwgamFja3BvdDogJCgnI2NmZy1qYWNrcG90JykudmFsdWUsCiAgICAgIH0gfSkgfSk7CiAgICAgICQoJy52NzktdG9wLXByb21vIG1hcnF1ZWUnKS50ZXh0Q29udGVudCA9ICQoJyNjZmctYmFubmVyJykudmFsdWU7CiAgICAgICQoJy52NzktaG90bGluZSBiJykudGV4dENvbnRlbnQgPSAkKCcjY2ZnLWhvdGxpbmUnKS52YWx1ZTsKICAgICAgJCgnI2xpdmUtamFja3BvdCcpLnRleHRDb250ZW50ID0gJCgnI2NmZy1qYWNrcG90JykudmFsdWU7CiAgICAgIHRvYXN0KCfEkMOjIGzGsHUgY+G6pXUgaMOsbmgnKTsKICAgIH0gY2F0Y2ggKGV4KSB7IHRvYXN0KGV4Lm1lc3NhZ2UsIHRydWUpOyB9CiAgfSk7CgogIGNvbnN0IHNhdmVOb3RpZnkgPSAkKCcjbm90aWZ5LXNhdmUnKTsKICBpZiAoc2F2ZU5vdGlmeSkgc2F2ZU5vdGlmeS5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsICgpID0+IHsKICAgICQoJy52NzktYm90dG9tLXRvYXN0IGInKS50ZXh0Q29udGVudCA9ICQoJyNub3RpZnktdGl0bGUnKS52YWx1ZTsKICAgICQoJy52NzktYm90dG9tLXRvYXN0IHAnKS5pbm5lckhUTUwgPSAkKCcjbm90aWZ5LWJvZHknKS52YWx1ZSArICcgLSA8dT7EkOG7lEkgUVXDgDwvdT4nOwogICAgdG9hc3QoJ8SQw6MgY+G6rXAgbmjhuq10IHRow7RuZyBiw6FvJyk7CiAgfSk7CgogIGNvbnN0IHNhdmVQd2QgPSAkKCcjcHdkLXNhdmUnKTsKICBpZiAoc2F2ZVB3ZCkgc2F2ZVB3ZC5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIGFzeW5jICgpID0+IHsKICAgIGNvbnN0IG1zZyA9ICQoJyNwd2QtbXNnJyk7IG1zZy50ZXh0Q29udGVudCA9ICcnOwogICAgdHJ5IHsKICAgICAgYXdhaXQgYXBpKCcvYXBpL2FkbWluL3Bhc3N3b3JkJywgeyBtZXRob2Q6ICdQT1NUJywgYm9keTogSlNPTi5zdHJpbmdpZnkoewogICAgICAgIGN1cnJlbnRQYXNzd29yZDogJCgnI3B3ZC1vbGQnKS52YWx1ZSwgbmV3UGFzc3dvcmQ6ICQoJyNwd2QtbmV3JykudmFsdWUsCiAgICAgIH0pIH0pOwogICAgICAkKCcjcHdkLW9sZCcpLnZhbHVlID0gJyc7ICQoJyNwd2QtbmV3JykudmFsdWUgPSAnJzsKICAgICAgdG9hc3QoJ8SQw6MgxJHhu5VpIG3huq10IGto4bqpdSBhZG1pbicpOwogICAgfSBjYXRjaCAoZXgpIHsgbXNnLnRleHRDb250ZW50ID0gZXgubWVzc2FnZTsgfQogIH0pOwoKICBzeW5jQ29uZmlnKCk7Cn0pKCk7Cg==
+/* V79 Portal UI + Admin authentication (PHP/Node-compatible static frontend) */
+(function () {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const API_BASE = (window.V79_API || 'api.php').replace(/\/$/, '');
+  let authed = false;
+
+  const api = async (path, opts = {}) => {
+    const res = await fetch(API_BASE + path, {
+      credentials: 'include',
+      headers: { 'Content-Type': 'application/json', ...(opts.headers || {}) },
+      ...opts,
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || ('HTTP ' + res.status));
+    return data;
+  };
+
+  const toast = (msg, err) => {
+    const wrap = $('#v79-toast');
+    if (!wrap) return;
+    const d = document.createElement('div');
+    if (err) d.className = 'err';
+    d.textContent = msg;
+    wrap.appendChild(d);
+    setTimeout(() => d.remove(), 3200);
+  };
+
+  function open(id) {
+    $$('.v79-modal').forEach((m) => m.classList.remove('open'));
+    const m = document.getElementById(id);
+    if (m) m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function close() {
+    $$('.v79-modal').forEach((m) => m.classList.remove('open'));
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('click', (e) => {
+    const opener = e.target.closest('[data-modal]');
+    if (opener) { e.preventDefault(); open(opener.dataset.modal); return; }
+    if (e.target.closest('[data-close]') || e.target.classList.contains('v79-modal')) { close(); return; }
+    const tab = e.target.closest('[data-col]');
+    if (tab) {
+      $$('.v79-dash-tabs button').forEach((b) => b.classList.toggle('active', b === tab));
+      const table = $('.v79-dash-table');
+      table.classList.toggle('hide-day', tab.dataset.col === 'month');
+      table.classList.toggle('hide-month', tab.dataset.col === 'day');
+      return;
+    }
+    const atab = e.target.closest('[data-tab]');
+    if (atab) {
+      $$('.v79-admin-nav button').forEach((b) => b.classList.toggle('active', b === atab));
+      $$('.v79-admin-tab').forEach((p) => p.classList.toggle('active', p.id === atab.dataset.tab));
+      return;
+    }
+    if (e.target.closest('.v79-product, .v79-mini-card button')) toast('Đang tải game...');
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+
+  // Live clock + animated jackpot (giữ nguyên chuyển động)
+  let tick = 0;
+  setInterval(() => {
+    tick++;
+    const c = $('#live-clock');
+    if (c) {
+      const d = new Date();
+      c.textContent = [d.getHours(), d.getMinutes(), d.getSeconds()].map((n) => String(n).padStart(2, '0')).join(':');
+    }
+    const jp = $('#live-jackpot');
+    if (jp && tick % 4 === 0) {
+      const arr = (jp.textContent || '23504572').replace(/\s/g, '').split('');
+      const i = Math.floor(Math.random() * arr.length);
+      arr[i] = String((Number(arr[i]) + 1) % 10);
+      jp.textContent = arr.join(' ');
+      const cfg = $('#cfg-jackpot'); if (cfg) cfg.value = jp.textContent;
+    }
+  }, 1000);
+
+  // Admin login
+  const form = $('#admin-login-form');
+  if (form) form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const err = $('#login-err');
+    err.textContent = '';
+    const btn = form.querySelector('button');
+    btn.disabled = true;
+    try {
+      await api('/api/admin/login', { method: 'POST', body: JSON.stringify({
+        username: form.username.value.trim(), password: form.password.value,
+      }) });
+      authed = true;
+      close();
+      toast('Đăng nhập quản trị thành công');
+      open('modal-admin');
+      syncConfig();
+    } catch (ex) { err.textContent = ex.message; }
+    finally { btn.disabled = false; }
+  });
+
+  const out = $('#admin-logout');
+  if (out) out.addEventListener('click', async () => {
+    try { await api('/api/admin/logout', { method: 'POST' }); } catch (_) {}
+    authed = false;
+    close();
+    toast('Đã đăng xuất');
+  });
+
+  async function syncConfig() {
+    try {
+      const data = await api('/api/data');
+      if (data.settings) {
+        if (data.settings.bannerText) $('.v79-top-promo marquee').textContent = data.settings.bannerText + ' · TẶNG CODE 0Đ GHỊ CHÚ HỘ ĐỔI QUÀ';
+        if (data.settings.jackpot) $('#live-jackpot').textContent = data.settings.jackpot;
+      }
+    } catch (_) { /* chạy độc lập khi không có backend */ }
+  }
+
+  const saveCfg = $('#cfg-save');
+  if (saveCfg) saveCfg.addEventListener('click', async () => {
+    try {
+      await api('/api/admin/section', { method: 'POST', body: JSON.stringify({ section: 'settings', data: {
+        siteName: $('#cfg-site').value, hotline: $('#cfg-hotline').value,
+        bannerText: $('#cfg-banner').value, jackpot: $('#cfg-jackpot').value,
+      } }) });
+      $('.v79-top-promo marquee').textContent = $('#cfg-banner').value;
+      $('.v79-hotline b').textContent = $('#cfg-hotline').value;
+      $('#live-jackpot').textContent = $('#cfg-jackpot').value;
+      toast('Đã lưu cấu hình');
+    } catch (ex) { toast(ex.message, true); }
+  });
+
+  const saveNotify = $('#notify-save');
+  if (saveNotify) saveNotify.addEventListener('click', () => {
+    $('.v79-bottom-toast b').textContent = $('#notify-title').value;
+    $('.v79-bottom-toast p').innerHTML = $('#notify-body').value + ' - <u>ĐỔI QUÀ</u>';
+    toast('Đã cập nhật thông báo');
+  });
+
+  const savePwd = $('#pwd-save');
+  if (savePwd) savePwd.addEventListener('click', async () => {
+    const msg = $('#pwd-msg'); msg.textContent = '';
+    try {
+      await api('/api/admin/password', { method: 'POST', body: JSON.stringify({
+        currentPassword: $('#pwd-old').value, newPassword: $('#pwd-new').value,
+      }) });
+      $('#pwd-old').value = ''; $('#pwd-new').value = '';
+      toast('Đã đổi mật khẩu admin');
+    } catch (ex) { msg.textContent = ex.message; }
+  });
+
+  syncConfig();
+})();

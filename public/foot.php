@@ -1,1 +1,13 @@
-ICAgIDxkaXYgY2xhc3M9J3Njcm9sbC1sb2FkJz48L2Rpdj4KICAgIDxmb290ZXIgY2xhc3M9J2hhcy1iZXN0c2VsbGVycycgaWQ9J2Zvb3Rlci13cmFwcGVyJz4KICAgICAgICA8ZGl2IGNsYXNzPSd2NzktY29udGFpbmVyIHY3OS1mb290ZXItaW5uZXInPgogICAgICAgICAgICA8ZGl2PjxiPlY3OTwvYj4g4oCUIEPhu5VuZyBnYW1lICYgdHJ1bmcgdMOibSDEkeG6oWkgbMO9IE1NTzwvZGl2PgogICAgICAgICAgICA8ZGl2PsKpIDIwMjYgVjc5IMK3IEjhu5cgdHLhu6MgMjQvNyDCtyA8YSBocmVmPScjJyBkYXRhLW1vZGFsPSdtb2RhbC1sb2dpbic+UXXhuqNuIHRy4buLPC9hPjwvZGl2PgogICAgICAgIDwvZGl2PgogICAgPC9mb290ZXI+CiAgICA8L2Rpdj4KCiAgICA8bGluayBocmVmPSJhc3NldHMvZm9vdGVyLmNzcyIgcmVsPSJzdHlsZXNoZWV0Ij4KICAgIDxzY3JpcHQgc3JjPSJhc3NldHMvYXBwLmpzIj48L3NjcmlwdD4KPC9ib2R5Pgo8L2h0bWw+Cg==
+    <div class='scroll-load'></div>
+    <footer class='has-bestsellers' id='footer-wrapper'>
+        <div class='v79-container v79-footer-inner'>
+            <div><b>V79</b> — Cổng game & trung tâm đại lý MMO</div>
+            <div>© 2026 V79 · Hỗ trợ 24/7 · <a href='#' data-modal='modal-login'>Quản trị</a></div>
+        </div>
+    </footer>
+    </div>
+
+    <link href="assets/footer.css" rel="stylesheet">
+    <script src="assets/app.js"></script>
+</body>
+</html>
