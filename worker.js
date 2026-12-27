@@ -206,6 +206,8 @@ export default {
         '/chi-tiet': 'detail.html',
         '/demo': 'detail.html',
         '/tin-nhan': 'chat.html',
+        '/ran-san-moi': 'snake.html',
+        '/snake': 'snake.html',
       };
       if (pageRoutes[path]) return asset(pageRoutes[path]);
       if (path.startsWith('/u/')) return asset('profile.html');
