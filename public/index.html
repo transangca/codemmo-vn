@@ -8,6 +8,10 @@
   <meta name="keywords" content="codemmo, codemmo.vn, mã nguồn mmo, bán code website, thiết kế website mmo, code shop game, code nạp thẻ, hosting, api thanh toán">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link href="buiducthanh.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="assets/shared.css" rel="stylesheet">
+  <link href="assets/site.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
   <script>window.APP_API = 'api.php';</script>
 </head>
@@ -33,7 +37,12 @@
                 </div>
             </div>
         </header>
-        <div id='nav-wrapper'>
+        <!-- CODEMMO portal navigation -->
+    <div id="cmPortalNav"></div>
+    <div class="container py-3">
+      <div class="row g-3" id="cmQuickLinks"></div>
+    </div>
+    <div id='nav-wrapper'>
             <div class='row'>
                 <div class='container'>
                     <nav class='nav-menu' id='nav-menu' itemscope='itemscope' itemtype='http://schema.org/SiteNavigationElement'>
@@ -287,11 +296,19 @@
     </div>
     <div class='mobile-menu-overlay'></div>
 
-    <!-- ADMIN ENTRY + BOOTSTRAP 5.3 ADMIN SUITE -->
-    <button class='codemmo-admin-fab' type='button' id='cm-admin-open' title='Quản trị CODEMMO.VN' aria-label='Quản trị'>
-        <i class='fas fa-user-shield'></i>
-    </button>
-    <div id='cm-admin-root'></div>
-    <script src='assets/app.js'></script>
+    
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/shared.js"></script>
+  <script src="assets/site.js"></script>
+  <script>
+    (function(){
+      const nav=document.getElementById('cmPortalNav');
+      if(nav){nav.innerHTML=CMSite.nav('/');CMSite.mountAuth(document.getElementById('navAuth'));
+      const ql=document.getElementById('cmQuickLinks');
+      if(ql) ql.innerHTML=[['/cong-dong','community','Cộng đồng MMO','Đăng bài · Like · Comment · Nhắn tin'],['/danh-muc','theme','Chợ Giao diện & Source','Xem demo · Mua bán · Đăng sản phẩm'],['/nap-tien','wallet','Ví & VietQR','Nạp tiền nhanh · Quản lý đơn hàng']].map(([h,ic,ti,de])=>'<div class="col-md-4"><a href="'+h+'" class="text-decoration-none"><div class="cm-post-card p-3 d-flex align-items-center gap-3 h-100">'+CM.icon3d(ic,44)+'<div><div class="fw-bold">'+ti+'</div><div class="small text-muted">'+de+'</div></div></div></a></div>').join('');}
+      document.querySelectorAll('.codemmo-admin-fab,#cm-admin-open,[data-admin-trigger]').forEach(x=>x.remove());
+    })();
+  </script>
 </body>
 </html>
