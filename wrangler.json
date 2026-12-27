@@ -5,6 +5,9 @@
   "compatibility_flags": [
     "nodejs_compat"
   ],
+  "kv_namespaces": [
+    { "binding": "DATA_KV", "id": "038f3fbc9a2e4374a2cdc264af09e48a" }
+  ],
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
